@@ -1,0 +1,22 @@
+WARUNGSAYUR POS - PANDUAN UPLOAD & BUILD APK
+==============================================
+
+Isi paket ZIP ini:
+1. index.html    -> Aplikasi kasir lengkap 100% offline (1 file tunggal).
+2. manifest.json -> Metadata aplikasi web / PWA.
+
+CARA MEMBUNGKUS MENJADI APK (CAPACITOR / ANDROID STUDIO):
+1. Buat folder proyek baru, misal: warungsayur-pos
+2. Buat subfolder bernama "www" lalu masukkan "index.html" dan "manifest.json" ke dalamnya.
+3. Di terminal dalam folder "warungsayur-pos", jalankan:
+   npm init -y
+   npm install @capacitor/core @capacitor/cli @capacitor/android
+   npx cap init "WarungSayur POS" "id.warungsayur.pos" --web-dir www
+   npx cap add android
+   npx cap copy android
+   npx cap open android
+4. Di Android Studio:
+   Klik Build -> Generate Signed App Bundle / APK -> pilih APK -> buat/pilih Keystore -> pilih release -> Create.
+5. File APK siap dibagikan dan diunduh pengguna Android.
+
+PIN Admin Default: 1234 (segera ganti di menu Pengaturan).

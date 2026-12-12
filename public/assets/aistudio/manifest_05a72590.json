@@ -1,0 +1,9 @@
+{
+  "name": "WarungSayur POS",
+  "short_name": "WarungSayur",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#15803d",
+  "description": "Aplikasi kasir offline toko sayur dan bahan pokok dapur dengan timbangan gram/ons/kg, PIN admin, dan backup harian/mingguan/bulanan."
+}

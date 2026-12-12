@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WarungSayur</string>
+    <string name="app_subtitle">Sayur &amp; Bahan Pokok</string>
+    <string name="status_offline_ready">100% Offline Siap</string>
+</resources>

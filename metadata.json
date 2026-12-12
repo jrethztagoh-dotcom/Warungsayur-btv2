@@ -1,0 +1,6 @@
+{
+  "name": "WarungSayur",
+  "description": "Aplikasi kasir offline toko sayur dan bahan pokok dengan timbangan gram/ons/kg, stok kulakan, pembukuan keuangan, PIN admin, log audit, dan backup harian/mingguan/bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

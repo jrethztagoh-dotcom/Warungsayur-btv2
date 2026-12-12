@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Market bag / cashier basket silhouette centered inside 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34,42 L74,42 L78,76 C78.4,79.3 75.8,82 72.5,82 L35.5,82 C32.2,82 29.6,79.3 30,76 Z" />
+    <!-- Bag handles -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M44,42 L44,35 C44,29.5 48.5,25 54,25 C59.5,25 64,29.5 64,35 L64,42" />
+    <!-- Leaf accent inside bag -->
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M54,51 C61,51 66,56 66,63 C59,63 54,58 54,51 Z" />
+    <path
+        android:fillColor="#FFEA580C"
+        android:pathData="M42,61 C42,55 47,51 53,51 C53,57 48,61 42,61 Z" />
+    <!-- Receipt / price bar -->
+    <path
+        android:fillColor="#FF15803D"
+        android:pathData="M42,68 L66,68 L66,73 L42,73 Z" />
+</vector>
